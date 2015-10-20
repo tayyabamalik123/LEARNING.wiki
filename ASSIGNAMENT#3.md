@@ -4,10 +4,10 @@
 
 
 
-QUS#1 Advantages and disadvantages relational and nonrelational database?                                                             
+# QUS#1 Advantages and disadvantages relational and nonrelational database?                                                             
     
 
-   .......... RELATIONAL DATABASE.........
+   ..........#  RELATIONAL DATABASE.........
 
 ADVANTAGES.......
 
