@@ -1,6 +1,7 @@
 # TAYYABA TAHIR
 # ROLL# 39
-# QUS#1:    What is DDL??                                                                                            DDL stand for data definition language.DDL statements create modify
+# QUS#1:    What is DDL??                                                                                                                                      
+                                                                                                                         DDL stand for data definition language.DDL statements create modify
    
  and remove data object such us tables indexes and users .
  
@@ -13,7 +14,7 @@ common DDL statement are CREATE
  
 # QUS#2:   What is DML??
 
-                   DML stand for data manipulation language is a family
+  DML stand for data manipulation language is a family
 
  of syntax elements similar to a computer
 
