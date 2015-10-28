@@ -29,4 +29,13 @@ UPDATE...SET...WHERE
 
 DELETE....FROM...WHERE
 
+# QUS#3: Difference DDL AND DML??
+
+(1) DDL former is the part of the language
+  that is used for creating database.
+        CREATE TABLE STD
+
+(2) DML statements are not use to create data
+
+
             
