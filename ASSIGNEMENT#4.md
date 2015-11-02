@@ -56,5 +56,55 @@ DELETE....FROM...WHERE
 (6) Data manipulation language will work data manipulate 
      the data itself.  
 
+# DATA TYPE
 
+TINY TEXT
+
+TEXT
+
+BLOB
+
+MEDIUMTEXT
+
+# NUMERIC DATA TYPE
+
+INT
+
+TINYINT
+
+SMALLINT
+
+MEDIUMINT
+
+BIGINT
+
+FLOAT
+
+DOUBLE
+
+# DATA AND TIME TYPE
+
+DATA 
+
+DATATIME 
+
+TIMESTAMP
+
+TIME 
+
+YEAR
+
+# STRING TYPE 
+
+CHAR
+
+VARCHAR
+
+BLOB
+
+TINYBLOB
+
+MEDIUMBLOB
+
+LONGBLOB
             
