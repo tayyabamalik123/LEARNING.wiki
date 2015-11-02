@@ -1,16 +1,19 @@
 # TAYYABA TAHIR
 # ROLL# 39
 # QUS#1:    What is DDL??  
-                                                                                                                                    DDL stand for data definition language'DDL statement  create modify                                                                                                                                                                                                                                                                                
+                                                                                                                                                                                                                                                                                                                                                                   
+              DDL stand for data definition language'
 
- and remove data object such us tables indexes and users .
- 
- DDL is a computer language that is used to define data structures .in database
+DDL is a computer language that is used to define data 
 
- management system it is used to specify a database scheme as a set of definition.
-common DDL statement are CREATE
+structure .in database management system. it is a used to 
 
- ALTER AND DROP.
+specify a database scheme as a set of definition  .DDL statement
+
+create modify and remove database object such as table indexes and users.
+
+ DDL statement are CREATE ALTER AND DROP.
+
  
 # QUS#2:   What is DML??
 
