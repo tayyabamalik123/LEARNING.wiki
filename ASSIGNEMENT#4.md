@@ -38,7 +38,19 @@ DELETE....FROM...WHERE
   that is used for creating database.
         CREATE TABLE STD
 
-(2) DML statements are not use to create data
+(2) DML statements are not use to create data structures. they are used 
+    to manipulate data .
+    for example SELECT statement
+   SELECT id,name
+   from std
+(3) Data definition language any commands that provide
+   structure and other information about your data .
+(4) Data manipulate language there is only 3 of then
+   INSERT UPDATE DELETE
+(5) Data definition language will work on structure of data 
+    define the data structure.
+(6) Data manipulation language will work data manipulate 
+     the data itself.  
 
 
             
